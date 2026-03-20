@@ -1,0 +1,3 @@
+John:15:Grade10:85.0,90.0,78.0
+Mary:16:Grade11:92.0,88.0,95.0
+Alice:14:Grade9:70.0,75.0,80.0emeribe stanley:14:5 class::80.0,90.0,79.0,89.0,56.0
