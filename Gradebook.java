@@ -7,11 +7,16 @@ import java.io.File;
 public class Gradebook {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
+
+        // building the gradebook using arraylist to store the student details and grades
+
         ArrayList<String> studentNames = new ArrayList<>();
         ArrayList<String> studentClasses = new ArrayList<>();
         ArrayList<Integer> studentAges = new ArrayList<>();
         ArrayList<String> studentAddress = new ArrayList<>();
         ArrayList<ArrayList<Double>> studentGrades = new ArrayList<>();
+
+        // reading through the gradebooj.txt
 
         try {
             File file = new File("gradebook.txt");
@@ -48,6 +53,9 @@ public class Gradebook {
 }
 
         int choice = 0;
+
+        // allowing the user to interact with the gradebook app through a menu system
+
         while (choice != 4) {
             System.out.println("1. Add student details");
             System.out.println("2. View all students details");
@@ -55,7 +63,8 @@ public class Gradebook {
             System.out.println("4. Exit");
             System.out.print("Enter your choice: ");
             choice = scanner.nextInt();
-            scanner.nextLine(); // Consume the newline character
+            scanner.nextLine();
+             // Consume the newline character
 
             if (choice == 1) {
                 scanner.nextLine();
@@ -150,6 +159,7 @@ public class Gradebook {
             }
         }
 
+        // end of the program, closing the scanner and saying goodbye to the user
         System.out.println("Thank you for using the gradebook app. Goodbye!");
         scanner.close();
     }
